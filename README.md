@@ -27,7 +27,7 @@ Windows and Mac need Node.js 18 or newer (free, from nodejs.org).
 
 ## Price
 
-**$9 one-time.** You get a zip with the HTML viewer, the Markdown importer, the Windows launcher, the Obsidian plugin, sample notes and an install guide.
+**$12 one-time.** You get a zip with the HTML viewer, the Markdown importer, the Windows launcher, the Obsidian plugin, sample notes and an install guide.
 
 **[Buy on Gumroad →](https://willwasen.gumroad.com/l/black-hole)**
 
