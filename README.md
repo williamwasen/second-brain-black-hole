@@ -3,7 +3,7 @@
 A 3D map of your notes: one black hole in the middle, your notes orbiting it as stars, light bending around it.
 
 <p align="center">
-  <a href="https://willwasen.gumroad.com/l/black-hole"><img src="https://img.shields.io/badge/Buy%20on%20Gumroad-%249%20one--time-ff90e8?style=for-the-badge" alt="Buy on Gumroad: $9 one-time" height="44"></a>
+  <a href="https://willwasen.gumroad.com/l/black-hole"><img src="https://img.shields.io/badge/Buy%20on%20Gumroad-%249%20one--time-ff90e8?style=for-the-badge" alt="Buy on Gumroad: $12 one-time" height="44"></a>
 </p>
 
 ![Second Brain Black Hole showing 14 sample notes in five clusters around a black hole](docs/images/black-hole.png)
