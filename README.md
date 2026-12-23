@@ -1,54 +1,51 @@
 # Second Brain Black Hole
 
-A 3D map of your notes: one black hole in the middle, your notes orbiting it as stars, light bending around it.
+Your notes and AI chats as a 3D black hole you can fly through. Every star is a note. Links pull related ones together.
 
 <p align="center">
-  <a href="https://willwasen.gumroad.com/l/black-hole"><img src="https://img.shields.io/badge/Buy%20on%20Gumroad-%249%20one--time-ff90e8?style=for-the-badge" alt="Buy on Gumroad: $12 one-time" height="44"></a>
+  <a href="https://willwasen.gumroad.com/l/black-hole?utm_source=github&utm_medium=readme&utm_campaign=black-hole"><img src="docs/images/black-hole.gif" width="640" alt="A second brain with about 1,000 ideas spinning around a black hole"></a>
 </p>
 
-![Second Brain Black Hole showing 14 sample notes in five clusters around a black hole](docs/images/black-hole.png)
+<p align="center">
+  <a href="https://willwasen.gumroad.com/l/black-hole?utm_source=github&utm_medium=readme&utm_campaign=black-hole"><img src="https://img.shields.io/badge/Get%20it%20on%20Gumroad-%2412%20one--time-ff90e8?style=for-the-badge" alt="Get it on Gumroad: $12 one-time"></a>
+</p>
 
-## What it does
+## Make your map in a minute
 
-- Turns a folder of Markdown notes into one HTML file you open in your browser. Every note is a star, and links between notes become connections.
-- Groups notes into clusters by folder, tag or links, picked automatically.
-- Click a star to read the note. Drag to rotate, scroll to zoom.
-- Runs on your GPU, fully on your computer: no server, no tracking, no network requests. Your notes are only read, never changed.
+1. Unzip the download and open `Build My Brain.html` in your browser. There's nothing to install.
+2. Drag in a notes folder, or the `.zip` from a ChatGPT or Claude export.
+3. Click **Open my map**.
 
-It is only the visual. It has no note-taking app, AI or sync built in.
+The map runs on your computer. It has no account or tracking, makes no network requests, and never changes your notes.
+
+## What you get
+
+- **Any Markdown folder** becomes a map, grouped by folder, tag or links
+- **ChatGPT and Claude exports** become a map too, one star per chat
+- **An Obsidian plugin** that opens your vault as the black hole in its own tab
+- **Search** that flies the camera to the note you pick
+- **Themes, disk colors, a cinematic tour and a screensaver**
+- **Launchers** for Mac and Windows, for very large folders
+- **Brain Engine**, an optional add-on: ranked search, a check for broken links and duplicates, and a way for Claude to read your notes. Every part is off until you turn it on.
 
 ## Works on
 
-- **Windows**: double-click `Build My Brain (Windows).bat`, pick your notes folder, and the map opens.
-- **Mac**: two commands in Terminal, written out step by step in the included `INSTALL.md`.
-- **Obsidian** (desktop): a plugin that shows your vault as the black hole in its own tab. Select a star to open the note.
-
-Windows and Mac need Node.js 18 or newer (free, from nodejs.org).
+Mac and Windows, in current Chrome, Edge, Firefox and Safari. The Obsidian plugin is desktop only. The launchers need Node.js 18 or newer, and Brain Engine needs 22.13 or newer. The browser version needs neither.
 
 ## Price
 
-**$12 one-time.** You get a zip with the HTML viewer, the Markdown importer, the Windows launcher, the Obsidian plugin, sample notes and an install guide.
+**$12 once.** Updates are included and show up in your Gumroad library.
 
-**[Buy on Gumroad →](https://willwasen.gumroad.com/l/black-hole)**
+**[Get Second Brain Black Hole →](https://willwasen.gumroad.com/l/black-hole?utm_source=github&utm_medium=readme&utm_campaign=black-hole)**
 
-## Free versions
+## Questions
 
-Versions before v1.0.0 were released under the MIT license and remain in this repository's git history (tags `0.1.0` to `0.1.3`). That license still applies to them. Version 1.0.0 and later are sold under a personal-use license.
+**Can I get a refund?** Reply to your Gumroad receipt.
 
-## FAQ
+**Where do I get help?** Open an [issue](https://github.com/williamwasen/second-brain-black-hole/issues). Please don't attach your notes or your `my-brain.html`, because it holds their full text.
 
-**Do I get updates?**
-Yes. New versions are added to the same Gumroad product, and you can download them from your Gumroad library.
-
-**Can I get a refund?**
-Refunds are handled through Gumroad. Reply to your Gumroad receipt or contact the seller from the product page.
-
-**Where do I get help?**
-Open an issue in this repository's [Issues](https://github.com/williamwasen/second-brain-black-hole/issues) tab. Please don't attach your notes or your `my-brain.html`, since it contains their full text.
-
-**Can I share it with a friend?**
-The license covers one person. Your friend can buy their own copy. The maps you build from your own notes are yours to share.
+**Can I share it?** The license covers one person. Maps you make from your own notes are yours to share.
 
 ## License
 
-The pre-1.0.0 code in this repository's history is MIT, see `LICENSE`. Version 1.0.0 and later ship with their own personal-use license inside the zip.
+Personal use, one license per person. The full license is in the download.
